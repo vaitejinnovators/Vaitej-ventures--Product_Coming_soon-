@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>VaiTej Ventures — Founder-Investor Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="VaiTej Ventures is an AI-native fundraising platform connecting founders and investors with smart deal intelligence." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="logo.png" type="image/png" sizes="32x32" />
+</head>
+
+<body data-page="home">
+  <div class="bg-orbit"></div>
+  <div class="bg-orbit bg-orbit-2"></div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="logo.png" class="logo-img" alt="VaiTej Logo" />
+        <div class="logo-text">VaiTej <span>Innovators</span></div>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="product.html" class="nav-link">Product</a>
+        <a href="founders.html" class="nav-link">Founders</a>
+        <a href="investors.html" class="nav-link">Investors</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="btn-ghost nav-cta" onclick="scrollToWaitlist()">Join Waitlist</button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section hero">
+      <div class="container hero-copy reveal">
+        <p class="eyebrow">AI-NATIVE FUNDRAISING LAYER</p>
+        <h1>Raise your next round faster, with signal — not spam.</h1>
+        <p>
+          VaiTej Ventures connects <strong>investor-ready founders</strong> and
+          <strong>high-intent investors</strong> through an AI matching and deal
+          intelligence engine built on real traction, not hype.
+        </p>
+        <div class="hero-actions">
+          <a href="#waitlist" class="btn-primary">Get Early Access</a>
+          </div>
+        <div class="tagline">
+          <span>✔ Smart-match deal engine</span>
+          <span>✔ Investor & founder dashboards</span>
+          <span>✔ AI coaching & deal memos</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Fundraising feels broken. VaiTej Ventures fixes the pipeline.</h2>
+          <p>
+            Founders spend months in cold outreach. Investors drown in noisy decks.  
+            VaiTej Ventures builds a shared decision layer — from <strong>readiness scoring</strong>
+            to <strong>curated deal flow</strong> and <strong>AI reporting</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section white-section">
+      <div class="container two-column">
+        <div class="column reveal">
+          <h2>One platform, three control centers.</h2>
+          <ul class="bullet-list">
+            <li>
+              <strong>Founder Dashboard</strong> — Smart-match feed, Pitch Hub, traction board, and messaging command
+              center so founders become “investor-ready” faster.
+            </li>
+            <li>
+              <strong>Investor Dashboard</strong> — Ranked deal feed, AI deal memos, deal rooms, and portfolio
+              intelligence so investors spend time only only on high-probability wins.
+            </li>
+            <li>
+              <strong>Admin & Ops Layer</strong> — Verification queues, AI session monitoring, and platform analytics
+              to keep the ecosystem trusted and scalable from day one.
+            </li>
+          </ul>
+        </div>
+        <div class="column reveal delay-1">
+          <div class="glass-panel">
+            <div class="panel-title">ROLLING PRIVATE BETA</div>
+            <p>
+              We’re onboarding a limited set of founders, investors, and partners to shape the first release of
+              VaiTej Ventures — including dashboards, SmartMatch engine, and AI readiness reports.
+            </p>
+            <p>
+              Apply to the waitlist and we’ll align you to the right cohort: <strong>Founders</strong>,
+              <strong>Investors</strong>, or <strong>Strategic Partners</strong>.
+            </p>
+            <a href="#waitlist" class="btn-primary">Apply for Early Access</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section waitlist-section" id="waitlist">
+      <div class="container">
+        <div class="waitlist-card glass-panel reveal">
+          <h2>Join the VaiTej Ventures early access list.</h2>
+          <p>
+            Tell us who you are and we’ll prioritize access for the most aligned founders and investors.
+          </p>
+
+          <form class="waitlist-form">
+            <div class="waitlist-row">
+              <input type="email" placeholder="you@startup.com" id="waitlist-email" name="email" required />
+              <select id="waitlist-role" name="role">
+                <option value="founder">Founder</option>
+                <option value="investor">Investor</option>
+                <option value="partner">Partner / Other</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-primary">Request Access</button>
+          </form>
+          <p class="form-status waitlist-status" id="waitlist-status"></p>
+
+          <p class="waitlist-meta">Invite-only beta · We’ll reach out as soon as your cohort opens.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column footer-brand">
+          <a href="index.html" class="logo footer-logo">
+            <img src="logo.png" class="logo-img" alt="VaiTej Logo" />
+            <div class="logo-text">VaiTej <span>Ventures</span></div>
+          </a>
+          <div class="tagline"><span>AI-native fundraising intelligence.</span></div>
+        </div>
+  
+        <div class="footer-column">
+          <h4>Platform</h4>
+          <ul class="footer-links">
+            <li><a href="product.html">Product</a></li>
+            <li><a href="founders.html">For Founders</a></li>
+            <li><a href="investors.html">For Investors</a></li>
+          </ul>
+        </div>
+  
+        <div class="footer-column">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+  
+        <div class="footer-column footer-cta">
+          <h4>Get Started</h4>
+          <p>Join our private beta cohort for early access.</p>
+          <a href="index.html#waitlist" class="btn-primary-small">Join Waitlist</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year"></span> VaiTej Innovators. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
